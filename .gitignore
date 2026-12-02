@@ -1,0 +1,14 @@
+# Archivos privados: se conservan fuera de este repositorio.
+*PRIVAD*
+*privad*
+*.sqlite*
+*.db
+*.sql
+*.xlsx
+*.csv
+*.zip
+.env*
+.dev.vars*
+cloudflare/
+.wrangler/
+node_modules/
