@@ -7,7 +7,7 @@ try {
 } catch {}
 if (origin) {
   window.SEN_API_BASE = origin;
-  await import("./assets/index-DgU8JYbZ.js");
+  await import("./assets/index-CAE0BTK0.js");
 } else {
   const main = document.createElement('main');
   main.className = 'loading';
